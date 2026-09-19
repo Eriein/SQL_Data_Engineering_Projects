@@ -35,3 +35,6 @@ target/
 .idea/
 .vscode/
 __pycache__/
+
+# ramdon things
+log-doc.md
