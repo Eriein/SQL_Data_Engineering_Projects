@@ -162,15 +162,9 @@ ORDER BY postings DESC
 LIMIT 5;
 ```
 
-| Skill | Postings | Remote % |
-|---|---|---|
-| SQL | 233,132 | 12.5 |
-| Python | 224,102 | 12.8 |
-| AWS | 130,205 | 13.7 |
-| Azure | 128,822 | 11.0 |
-| Spark | 106,904 | 12.0 |
+![Bar chart of the top five skills in data engineer postings: SQL 233,132, Python 224,102, AWS 130,205, Azure 128,822, Spark 106,904](../images/1_2_Skills_Demand_Chart.png)
 
-SQL and Python lead by a wide margin, and AWS and Azure are nearly tied. The mart answers this from 52K summary rows instead of joining millions of job-skill records.
+SQL and Python lead by a wide margin, and AWS and Azure are nearly tied. Remote share is similar across all five skills, from 11.0% (Azure) to 13.7% (AWS). The mart answers this from 52K summary rows instead of joining millions of job-skill records.
 
 ## 💻 SQL Skills Demonstrated
 
